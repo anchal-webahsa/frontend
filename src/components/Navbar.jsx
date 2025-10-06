@@ -324,18 +324,18 @@ const Navbar = () => {
   const [activeDropdown, setActiveDropdown] = useState(null);
 
   return (
-    <header className="fixed top-0 w-full z-50 bg-black text-white shadow-md ">
-      <nav className="max-w-7xl mx-auto px-6 hover:text-green-600">
-        <ul className="flex items-center justify-center space-x-10 py-5 uppercase font-bold text-sm tracking-wider">
+    <header className="fixed top-0 w-full z-50 bg-black bg-opacity-90 backdrop-blur-md border-b border-green-400/20 text-white shadow-lg shadow-green-400/10">
+      <nav className="max-w-7xl mx-auto px-4 md:px-6">
+        <ul className="flex items-center justify-center space-x-4 md:space-x-6 lg:space-x-10 py-3 md:py-5 uppercase font-bold text-xs md:text-sm tracking-wider">
           
           {/* Home */}
           <li>
             <Link
               href="/"
-              className="relative group"
+              className="relative group text-white hover:text-green-400 transition-colors duration-300"
             >
               Home
-              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
             </Link>
           </li>
 
@@ -345,24 +345,24 @@ const Navbar = () => {
             onMouseEnter={() => setActiveDropdown("learn")}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button className="relative group">
+            <button className="relative group text-white hover:text-green-400 transition-colors duration-300">
               Learn
-              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
             </button>
             {activeDropdown === "learn" && (
-              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-48">
+              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-48 z-50">
                 <li>
-                  <Link href="/labs/1" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/labs" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Labs
                   </Link>
                 </li>
-                <li className="relative group">
-                  <Link href="/OSCP_Certificate" className="block px-4 py-2 hover:bg-green-600">
+                <li>
+                  <Link href="/OSCP_Certificate" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Get Certified
                   </Link>
                 </li>
                 <li>
-                  <Link href="/oscp-style-exercise" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/oscp-style-exercise" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     OSCP Simulations
                   </Link>
                 </li>
@@ -376,24 +376,24 @@ const Navbar = () => {
             onMouseEnter={() => setActiveDropdown("competes")}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button className="relative group">
+            <button className="relative group text-white hover:text-green-400 transition-colors duration-300">
               Competes
-              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
             </button>
             {activeDropdown === "competes" && (
-              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-56">
+              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-56 z-50">
                 <li>
-                  <Link href="/upcoming-challenges" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/upcoming-challenges" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Upcoming Challenges
                   </Link>
                 </li>
                 <li>
-                  <Link href="/historical-challenges" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/historical-challenges" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Historical Challenges
                   </Link>
                 </li>
                 <li>
-                  <Link href="/leaderboard" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/leaderboard" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Leaderboard
                   </Link>
                 </li>
@@ -407,29 +407,29 @@ const Navbar = () => {
             onMouseEnter={() => setActiveDropdown("oscp")}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <button className="relative group">
+            <button className="relative group text-white hover:text-green-400 transition-colors duration-300">
               OSCP Track
-              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
             </button>
             {activeDropdown === "oscp" && (
-              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-48 ">
+              <ul className="absolute top-full left-0 mt-2 bg-black text-white shadow-lg border border-green-500 rounded-md w-48 z-50">
                 <li>
-                  <Link href="/training-path" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/training-path" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Training Path
                   </Link>
                 </li>
                 <li>
-                  <Link href="/testimonial" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/testimonial" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Testimonial
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gallery" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/gallery" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     Gallery
                   </Link>
                 </li>
                 <li>
-                  <Link href="/faq" className="block px-4 py-2 hover:bg-green-600">
+                  <Link href="/faq" className="block px-4 py-2 hover:bg-green-600 hover:text-white transition-colors duration-200">
                     FAQ
                   </Link>
                 </li>
@@ -441,10 +441,10 @@ const Navbar = () => {
           <li>
             <Link
               href="/blog"
-              className="relative group"
+              className="relative group text-white hover:text-green-400 transition-colors duration-300"
             >
               Blog
-              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-green-400 transition-all duration-300 group-hover:w-full"></span>
             </Link>
           </li>
         </ul>
